@@ -1,0 +1,25 @@
+# =============================================
+# DEPENDÊNCIAS DO PROJETO TEXT2SQL
+# =============================================
+# Para instalar: pip install -r requirements.txt
+
+# --- Backend ---
+fastapi==0.111.0          # Framework web para criar a API REST
+uvicorn==0.29.0           # Servidor ASGI para rodar o FastAPI
+pydantic==2.7.1           # Validação de dados com modelos tipados
+pydantic-settings==2.2.1  # Configurações via variáveis de ambiente
+
+# --- Google Generative AI (Gemini + Embeddings) ---
+google-generativeai==0.8.3  # SDK oficial do Google para Gemini e text-embedding-004
+
+# --- Manipulação de dados e embeddings ---
+numpy==1.26.4             # Operações matemáticas (cálculo de similaridade)
+
+# --- Frontend ---
+streamlit==1.35.0         # Interface web interativa sem necessidade de HTML/CSS/JS
+requests==2.32.2          # Fazer requisições HTTP para o backend FastAPI
+
+# --- Utilitários ---
+python-dotenv==1.0.1      # Carregar variáveis do arquivo .env
+httpx==0.27.0             # Cliente HTTP assíncrono (usado internamente pelo FastAPI)
+grpcio>=1.60.0            # Dependência interna do SDK do Google

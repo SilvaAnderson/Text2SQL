@@ -1,0 +1,26 @@
+# =============================================
+# .gitignore - Arquivos que o Git deve ignorar
+# =============================================
+
+# Variáveis de ambiente (NUNCA suba ao Git - contém chaves secretas!)
+.env
+
+# Ambientes virtuais Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDEs
+.vscode/settings.json
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
